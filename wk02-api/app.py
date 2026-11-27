@@ -4,4 +4,4 @@ app = FastAPI()
 
 @app.get("/")
 def read_root():
-    return { "message": "Hello, from ACR Tasks v2!" }
+    return { "message": "Hello, from ACR Tasks v3!" }
